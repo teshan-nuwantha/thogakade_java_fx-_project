@@ -1,4 +1,4 @@
-package controller;
+package controller.customerController;
 
 import com.jfoenix.controls.JFXButton;
 import javafx.event.ActionEvent;
